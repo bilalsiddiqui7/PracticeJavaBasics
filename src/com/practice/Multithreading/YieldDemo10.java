@@ -7,15 +7,15 @@ package com.practice.Multithreading;
 
 public class YieldDemo10 {
     public static void main(String[] args) {
-        Thread t1 = new Thread(new YieldRunnable(), "Thread-1");
-        Thread t2 = new Thread(new YieldRunnable(), "Thread-2");
+        Thread t1 = new Thread(new MyRunnable(), "Thread-1");
+        Thread t2 = new Thread(new MyRunnable(), "Thread-2");
 
         t1.start();
         t2.start();
     }
 }
 
-class YieldRunnable implements Runnable {
+class MyRunnable1 implements Runnable {
     @Override
     public void run() {
         for (int i = 0; i < 5; i++) {
@@ -25,3 +25,4 @@ class YieldRunnable implements Runnable {
         }
     }
 }
+
