@@ -15,6 +15,7 @@ class Singleton4 {
 //				check if the object is null two times. This second check is necessary because another
 //				thread might have created the instance while the current thread was waiting to acquire 
 //				the lock.
+//              why exactly we need the second lock explanation given at the end
 			}
 		}
 		return obj;
@@ -56,3 +57,35 @@ public class MainClass4_DoubleCheckedLocking {
 	}
 
 }
+
+/*
+Thread 2 gets the lock.
+
+But remember:
+
+Thread 2 checked this before waiting:
+
+        if (obj == null)
+
+At that time it was null.
+
+But while Thread 2 was waiting, Thread 1 created the object!
+
+So now:
+
+obj != null
+
+Therefore Thread 2 needs to check again:
+
+        if (obj == null)  // SECOND CHECK
+
+This time:
+
+NO → object already exists
+
+So Thread 2 doesn't create another object.
+
+It eventually returns the existing obj.
+
+That's why the second check is necessary.
+*/

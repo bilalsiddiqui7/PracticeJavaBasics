@@ -138,14 +138,14 @@ public class ComparableComparator {
 //		System.out.println("After sorting using Comparator-> ");
 //		employees.stream().forEach((obj)-> System.out.println(obj));
 
-		NameCompare nameCompareObj = new NameCompare();
-		Collections.sort(employees, nameCompareObj);
-		System.out.println("After sorting using Comparator-> ");
-		employees.stream().forEach((obj)-> System.out.println(obj));
-
-//		NameLengthCompare nameLengthCompareObj=new NameLengthCompare();
-//		Collections.sort(employees, nameLengthCompareObj);
-//		System.out.println("After sorting using Comparator-> " + employees);
+//		NameCompare nameCompareObj = new NameCompare();
+//		Collections.sort(employees, nameCompareObj);
+//		System.out.println("After sorting using Comparator-> ");
 //		employees.stream().forEach((obj)-> System.out.println(obj));
+
+		NameLengthCompare nameLengthCompareObj=new NameLengthCompare();
+		Collections.sort(employees, nameLengthCompareObj);
+		System.out.println("After sorting using Comparator-> " + employees);
+		employees.stream().forEach((obj)-> System.out.println(obj));
 	}
 }

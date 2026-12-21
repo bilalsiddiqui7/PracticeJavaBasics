@@ -38,7 +38,7 @@ public class Multithreading6 {
 		Thread t2 = new Thread(t2Run);
 		t1.setName("Hi thread");
 		t2.setName("Hello thread");
-		t1.setPriority(Thread.MAX_PRIORITY);
+		t1.setPriority(Thread.MAX_PRIORITY); // Thread priority = preference, NOT guarantee.
 		t2.setPriority(Thread.MIN_PRIORITY);
 		t1.start();
 		try {

@@ -8,7 +8,7 @@ class Singleton3 {
 	}
 
 	public static synchronized Singleton3 getInstance() {  // If we make this method
-//		synchronized only one thread can access this method at a Time. but this also 
+//		synchronized only one thread can access this method at a Time. but this also
 //		have a disadvantage ie. it will take lot of time if we are calling the method
 //		multiple times so we can overcome this by using concept of double checked locking
 		if (obj == null)

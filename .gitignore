@@ -1,0 +1,43 @@
+# Compiled output
+bin/
+out/
+target/
+build/
+*.class
+
+# Packages
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Logs
+*.log
+hs_err_pid*
+
+# Serialized files from demos
+*.ser
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Maven / Gradle
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -4,7 +4,7 @@ package com.practice.SingletonDesignPattern;
 //1)creating the static object inside the same class
 //2)making the constructor as private
 //3)creating a static method and returning the static object of the same class. 
-//We are creating the static method because we dont have to create the object of the class
+//We are creating the static method because we don't have to create the object of the class
 class Singleton {
 	static Singleton obj = new Singleton(); // Eager - There is a disadvantage
 //	here that this obj is a static object so it will be created 
